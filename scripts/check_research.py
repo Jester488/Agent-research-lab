@@ -2,7 +2,7 @@ import re
 import sys
 import pathlib
 
-files = sorted(pathlib.Path("research").glob("*.md"))
+files = sorted(pathlib.Path(".").glob("**/research/*.md"))
 if not files:
     print("No research files yet - nothing to check")
     sys.exit(0)
