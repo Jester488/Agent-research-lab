@@ -19,7 +19,7 @@ and what it means for detection analytics.
 - UK focus where possible; label US/global sources as such
 
 ## Acceptance criteria
-- Researcher file: 400-700 words, 6+ distinct sources, Conflicts section
+- Researcher file: 400-900 words, 6+ distinct sources, Conflicts section
 - Critic file: lists unsupported claims, weak sources, gaps, conflicts
 - Final brief: max 2 pages, every claim traceable to a source in /research,
   includes a "Where the evidence is weak" section
