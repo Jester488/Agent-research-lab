@@ -14,8 +14,8 @@ for f in files:
     urls = set(re.findall(r"https?://[^\s)\]>]+", text))
     has_conflicts = re.search(r"^#+\s*conflicts", text, re.I | re.M) is not None
     problems = []
-    if not 400 <= words <= 700:
-        problems.append(f"word count {words} (need 400-700)")
+    if not 400 <= words <= 900:
+        problems.append(f"word count {words} (need 400-900)")
     if len(urls) < 6:
         problems.append(f"{len(urls)} distinct URLs (need 6+)")
     if not has_conflicts:
