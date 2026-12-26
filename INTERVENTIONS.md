@@ -9,3 +9,6 @@
 
 # In scripts/check_research.py, change 400 <= words <= 700 to 400 <= words <= 900 and update the message text to match.
 # In SPEC.md, change the 400-700 range to 400-900.
+
+# ————
+#STATUS.md can't tell whether the fixers have merged. It shows all four prompts together and relies on you to order them
