@@ -1,17 +1,9 @@
 # Status: 003-open-banking-identity
 
-**Stage:** Stage 1: research
+**Stage:** Stage 2: critic
 
-**Next:** Start one agent per missing file (01, 02, 03). Merge each PR once checks are green.
-
-```
-Follow RUNBOOK.md Stage 1 for run folder runs/003-open-banking-identity. You are researcher 1 (sub-topic 1 in RUN.md). Summarise published industry reports and statistics only, with sources.
-```
+**Next:** Start one critic agent.
 
 ```
-Follow RUNBOOK.md Stage 1 for run folder runs/003-open-banking-identity. You are researcher 2 (sub-topic 2 in RUN.md). Summarise published industry reports and statistics only, with sources.
-```
-
-```
-Follow RUNBOOK.md Stage 1 for run folder runs/003-open-banking-identity. You are researcher 3 (sub-topic 3 in RUN.md). Summarise published industry reports and statistics only, with sources.
+Follow RUNBOOK.md Stage 2 for run folder runs/003-open-banking-identity. This is a defensive, editorial review of published industry reporting for a fraud analytics team. Do not add or expand technical detail about attack methods. Write review/critic.md, starting with one VERDICT line per research file (PASS or REVISE).
 ```
