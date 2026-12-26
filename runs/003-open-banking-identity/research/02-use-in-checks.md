@@ -8,7 +8,7 @@ Researcher 2. UK only. Checked 26 December 2026.
 
 **Affordability is the main use.** The FCA said adoption was increasing, "mainly for affordability assessments". At the margin, it may also be a credit-risk proxy for thin-file consumers. Whether it will replace bureau data "remains an open question". [HIGH] December 2023, older than 2024. [1]
 
-**Lenders report wide use.** In a survey of 100 UK lenders, 98% said they use both bureau and open banking data in affordability assessments. Bureau data still underpins 87% of credit decisioning. Measures reported use, not share of applications. Vendor co-published. [MEDIUM] 1 October 2026. [2]
+**Lenders report wide use.** In a survey of 100 UK lenders, 98% said they use both bureau and open banking data in affordability assessments. Bureau data still underpins 87% of credit decisioning. Measures reported use, not share of applications. Vendor co-published. [LOW] 1 October 2026. [2]
 
 **Statement collection.** In a Leeds Building Society mortgage pilot, about 50% of sole applicants clicked through to consent, and 95% of those finished. Statement retrieval fell from four days to minutes. One broker, vendor case study. [MEDIUM] 15 July 2025. [3]
 
@@ -16,17 +16,17 @@ Researcher 2. UK only. Checked 26 December 2026.
 
 ## Identity providers
 
-**Few accept it so far.** Of 42 certified UK providers answering, 5 accept open banking as evidence, against 38 for UK passports and 8 for bank statements. The government added the category because of its "increasing use" in identity checking. Counts providers, not checks. [HIGH] 13 October 2026. [5]
+**Few accept it so far.** Of 42 certified UK providers answering, 5 accept open banking as evidence, against 38 for UK passports and 8 for bank statements. The government added the category because of its "increasing use" in identity checking. Counts providers, not checks. Survey ran April to mid-May 2026, covering services certified against trust framework version 0.4, not 1.0. [HIGH] 13 October 2026. [5]
 
-**It can count as strong evidence.** Government guidance (GPG 45, version 1.0) scores a current account shown through open banking at 3 out of 4 for strength, level with a UK photocard driving licence. Strength does not show that evidence is genuine or belongs to the applicant. [HIGH] 3 March 2026. [6]
+**It can count as strong evidence.** Government guidance (GPG 45, version 1.0) scores a current account shown through open banking at 3 out of 4 for strength, level with a UK photocard driving licence. Strength does not show that evidence is genuine or belongs to the applicant. [HIGH] Pre-release 3 March 2026; final release 9 June 2026. [6]
 
-**One source is rarely enough.** Industry anti-money-laundering guidance says a single-source electronic check is "not normally enough on its own to verify identity", unless the provider meets set criteria. Open banking is not named. [HIGH] October 2026. [7]
+**One source is rarely enough.** Industry anti-money-laundering guidance says an electronic check can stand alone if it uses multiple sources over time, includes qualitative checks on the strength of the information, or is done through a provider meeting set criteria. A single-source check is "not normally enough on its own to verify identity". It may be sufficient where, for example, the source was issued by a government authority and has cryptographic security features. Open banking is not named. [HIGH] October 2026. [7]
 
 **Example.** OneID reuses bank-verified details to confirm identity or age, after customer consent and bank login. Provider case study. [MEDIUM] 4 June 2025. [8]
 
 ## Fraud checks
 
-**False documents.** Cifas false-application filings for loans rose 33% in the first half of 2026, particularly where documents were altered or false. All false-application filings fell 26%. [HIGH] Page undated; covers January to June 2026. [9] Bank-sourced data could reduce reliance on such documents. That is this note's inference, not a Cifas finding.
+**False documents.** Cifas false-application filings for loans rose 33% in the first half of 2026, particularly where documents were altered or false. All false-application filings fell 26%. [HIGH] Page undated; covers January to June 2026. [9] Bank-sourced data could reduce reliance on such documents. That is this note's inference, not a Cifas finding. The FCA cautions that a statement obtained through open banking is not equivalent to a provider-issued one unless it contains full identity information, which lenders need to verify that the account belongs to the applicant. [HIGH] November 2022, older than 2024. [15]
 
 **Payment context.** A 2024 pilot concluded that sharing transaction risk indicators helps identify fraudulent open banking payments and reduces false positives. No rates given. Payment checks, not identity checks. [MEDIUM] December 2026. [10]
 
@@ -34,13 +34,13 @@ Researcher 2. UK only. Checked 26 December 2026.
 
 ## Conflicts
 
-**Wide or limited use?** 98% of surveyed lenders report using the data. [MEDIUM] 1 October 2026. [2] ClearScore says consumer consent has stuck at around 30%. [MEDIUM] 17 February 2026. [11] The Leeds pilot reached about 50%. [MEDIUM] 15 July 2025. [3] The first counts lenders; the others count consumers.
+**Wide or limited use?** 98% of surveyed lenders report using the data. [LOW] 1 October 2026. [2] ClearScore says consumer consent has stuck at around 30%. [MEDIUM] 17 February 2026. [11] The Leeds pilot reached about 50%. [MEDIUM] 15 July 2025. [3] The first counts lenders; the others count consumers.
 
 **An old figure recycled.** A Plaid-sponsored report says 71% of institutions have implemented open banking. [LOW] June 2025. [12] Its footnote leads to an Equifax survey of 127 decision-makers from 2022. [LOW] Published 2023, older than 2024. [13]
 
-**One uplift, quoted twice.** ClearScore reports 14% more marketplace lending where the data is used. [MEDIUM] 17 February 2026. [11] Open Banking Limited's £280 million consumer-credit estimate assumes that same 14%. [LOW] March 2026. [14] These are not independent findings.
+**One uplift, quoted twice.** ClearScore reports 14% more marketplace lending where the data is used. Company's own figure. [LOW] 17 February 2026. [11] EY's £280 million consumer-credit figure, produced for Open Banking Limited, assumes that same 14%. It is modelled potential; the model puts the latest year at about £28 million. [LOW] March 2026. [14] These are not independent findings.
 
-**Strong evidence, weak matching?** GPG 45 scores the account highly. [HIGH] 3 March 2026. [6] The FCA found identity matching "challenging", because account providers must share a name but not full details. [HIGH] November 2022, older than 2024. [15]
+**Strong evidence, weak matching?** GPG 45 scores the account highly. [HIGH] Pre-release 3 March 2026; final release 9 June 2026. [6] The FCA found identity matching "challenging", because account providers must share a name but not full details. [HIGH] November 2022, older than 2024. [15]
 
 ## Sources
 
@@ -59,3 +59,7 @@ Researcher 2. UK only. Checked 26 December 2026.
 13. https://assets.equifax.com/assets/unitedkingdom/open_banking_expo_how_open_banking_is_transforming_lending_and_credit_risk-white_papers.pdf
 14. https://www.openbanking.org.uk/wp-content/uploads/Unlocking-the-everyday-value-growth-opportunity-open-banking-UK.pdf
 15. https://www.fca.org.uk/publication/market-studies/ms19-1-2-annex-2.pdf
+
+## Changes made
+
+Fix round 1, 26 December 2026. Added the FCA caution on statements, both GPG 45 dates, the provider survey's dates and framework version, and the omitted money-laundering guidance routes and exception. Labelled £280 million as EY modelled potential. Lowered 98% and 14% to LOW. No new sources.
